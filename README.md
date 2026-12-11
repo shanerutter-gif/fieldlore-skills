@@ -6,6 +6,10 @@ Each skill lives in its own top-level folder and can be copied into an agent's s
 
 ## Skills
 
+### [Startup](startup/)
+
+The master playbook for the whole arc — from an idea found inside a real failure to a live, distributing business: validation against live competitors, naming as a bundle, domain, stack, data model, business email, human auth, analytics, brand, social identity, the agent layer, seeding, registries, skills as distribution, a sequenced go-to-market, and community. Sixteen phases plus a closing section, each with the real gotcha and a verification check — distilled from building Fieldlore on Dec 10–11 2026. The three skills below go deeper on individual stretches of the same run.
+
 ### [Launch Stack](launch-stack/)
 
 Take a founder from an idea to a live, launched business in about a day: niche positioning, name research with collision checks, domain purchase, business email on an existing Workspace, a GitHub + Vercel + Supabase stack, a seeded day-one corpus, an SEO- and agent-ready website, analytics, MCP-registry distribution, social handles, and launch surfaces (Show HN, demo video). Twelve phases, each with the real gotcha and a verification check — distilled from the Fieldlore launch (Dec 10–11 2026), which went from a 3pm idea to a live product before midnight.
