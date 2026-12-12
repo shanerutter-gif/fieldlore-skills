@@ -4,6 +4,25 @@ Installable agent skills distilled from real launches by the team behind **[Fiel
 
 Each skill lives in its own top-level folder and can be copied into an agent's skills directory (`~/.claude/skills/` or a project's `.claude/skills/`).
 
+## Install
+
+Install every skill in this repo with the skills CLI:
+
+```
+npx skills add shanerutter-gif/fieldlore-skills
+```
+
+Or install one skill at a time:
+
+```
+npx skills add shanerutter-gif/fieldlore-skills --skill startup
+npx skills add shanerutter-gif/fieldlore-skills --skill launch-stack
+npx skills add shanerutter-gif/fieldlore-skills --skill agent-ready
+npx skills add shanerutter-gif/fieldlore-skills --skill content-engine
+```
+
+The skills CLI works with Claude Code, Cursor, Codex, and other agent hosts that read the open SKILL.md format. Each skill in this repo is a top-level folder whose SKILL.md name matches its folder, so the whole repo or a single skill installs cleanly either way.
+
 ## Skills
 
 ### [Startup](startup/)
